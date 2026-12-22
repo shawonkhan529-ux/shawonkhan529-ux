@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://shawonkhan529-ux.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-55%20projects-00a862?style=for-the-badge" alt="Portfolio: 55 projects"></a>
   <a href="https://www.upwork.com/freelancers/~01929d58418045b742"><img src="https://img.shields.io/badge/Hire%20me-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork"></a>
-  <a href="https://www.fiverr.com/sawonakhonnisho"><img src="https://img.shields.io/badge/Fiverr-gigs-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr gigs"></a>
+  <a href="https://www.fiverr.com/sawonakhonnisho"><img src="https://img.shields.io/badge/Fiverr-gigs%20from%20%2440-1dbf73?style=for-the-badge" alt="Fiverr gigs"></a>
   <a href="mailto:shawonkhan529@gmail.com"><img src="https://img.shields.io/badge/Email-shawonkhan529%40gmail.com-0b0b10?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
