@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Shawon (Shonwor Hossen) 👋</h1>
-<p align="center"><b>Full-stack & AI developer · SaaS products · Chrome extensions · WordPress · n8n automation · AI agents</b></p>
+<p align="center"><b>AI automation engineer for agencies</b><br>n8n workflows · AI integrations · SaaS products · Chrome extensions · white-label WordPress · UI design</p>
 <p align="center">I build software that finds what's broken, and fixes it. 8 years at Saffat IT, a company that serves clients in the US, UK and beyond. I started in photo and video editing there and now build its software.</p>
 
 <p align="center">
