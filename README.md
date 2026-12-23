@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://portfolio.sawon.tech/"><img src="https://img.shields.io/badge/Portfolio-55%20projects-00a862?style=for-the-badge" alt="Portfolio: 55 projects"></a>
-  <a href="https://wa.me/8801790734412"><img src="https://img.shields.io/badge/WhatsApp-%2B880%201790%20734412-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
   <a href="mailto:shawonkhan529@gmail.com"><img src="https://img.shields.io/badge/Email-shawonkhan529%40gmail.com-0b0b10?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
@@ -55,7 +54,7 @@
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
 
 ### 💬 Work with me
-I reply with a clear plan, a timeline and a fixed price before I start. Send a brief through my [portfolio](https://portfolio.sawon.tech/#contact), message me on [WhatsApp](https://wa.me/8801790734412), or email shawonkhan529@gmail.com.
+I reply with a clear plan, a timeline and a fixed price before I start. Send a brief through my [portfolio](https://portfolio.sawon.tech/#contact) or email shawonkhan529@gmail.com.
 
 ---
 
