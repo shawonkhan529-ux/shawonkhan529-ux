@@ -1,9 +1,9 @@
-<h1 align="center">Hi, I'm Shawon (Shonwor H.) 👋</h1>
+<h1 align="center">Hi, I'm Shonwor Hossen Shawon 👋</h1>
 <p align="center"><b>Full-stack & AI developer · SaaS products · Chrome extensions · WordPress · n8n automation · AI agents</b></p>
-<p align="center">I build software that finds what's broken, and fixes it. 8 years as the developer at Saffat IT, building for clients in the US, UK and beyond.</p>
+<p align="center">I build software that finds what's broken, and fixes it. 8 years at Saffat IT, a company that serves clients in the US, UK and beyond. I started in photo and video editing there and now build its software.</p>
 
 <p align="center">
-  <a href="https://shawonkhan529-ux.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-55%20projects-00a862?style=for-the-badge" alt="Portfolio: 55 projects"></a>
+  <a href="https://portfolio.sawon.tech/"><img src="https://img.shields.io/badge/Portfolio-55%20projects-00a862?style=for-the-badge" alt="Portfolio: 55 projects"></a>
   <a href="https://www.upwork.com/freelancers/~01929d58418045b742"><img src="https://img.shields.io/badge/Hire%20me-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork"></a>
   <a href="https://www.fiverr.com/sawonakhonnisho"><img src="https://img.shields.io/badge/Fiverr-gigs%20from%20%2440-1dbf73?style=for-the-badge" alt="Fiverr gigs"></a>
   <a href="mailto:shawonkhan529@gmail.com"><img src="https://img.shields.io/badge/Email-shawonkhan529%40gmail.com-0b0b10?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -60,4 +60,4 @@ I reply with a clear plan, a timeline and a fixed price before I start. Hire me 
 
 ---
 
-> **Note:** Most of my work was built for Saffat IT and its brands. I'm the developer, not the owner, so their source code stays private. My [portfolio](https://shawonkhan529-ux.github.io/portfolio/) shows live links, screenshots and case studies for each project.
+> **Note:** Most of my work was built for Saffat IT and its brands. I'm the developer, not the owner, so their source code stays private. My [portfolio](https://portfolio.sawon.tech/) shows live links, screenshots and case studies for each project.
