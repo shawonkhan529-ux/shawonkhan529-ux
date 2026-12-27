@@ -1,12 +1,12 @@
-<p align="center"><a href="https://portfolio.sawon.tech/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/hero-still.webp"><img src="blog/hero.webp" width="846" alt="Shawon. I build AI automation for agencies."></picture></a></p>
+<p align="center"><a href="https://sawon.tech/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/hero-still.webp"><img src="blog/hero.webp" width="846" alt="Shawon. I build AI automation for agencies."></picture></a></p>
 
 <h2 align="center">Hi, I'm Shawon (Shonwor Hossen)</h2>
 <p align="center"><b>AI automation engineer for agencies</b><br>n8n workflows · AI integrations · SaaS products · Chrome extensions · white-label WordPress · UI design</p>
 <p align="center">I build software that finds what's broken, and fixes it. 8 years at Saffat IT, a company that serves clients in the US, UK and beyond. I started in photo and video editing there and now build its software.</p>
 
 <p align="center">
-  <a href="https://portfolio.sawon.tech/"><img src="https://img.shields.io/badge/Portfolio-55%20projects-ff5b3e?style=for-the-badge" alt="Portfolio: 55 projects"></a>
-  <a href="https://portfolio.sawon.tech/blog/"><img src="https://img.shields.io/badge/Blog-12%20articles-1f6feb?style=for-the-badge" alt="Blog: 12 articles"></a>
+  <a href="https://sawon.tech/"><img src="https://img.shields.io/badge/Portfolio-56%20projects-ff5b3e?style=for-the-badge" alt="Portfolio: 56 projects"></a>
+  <a href="https://sawon.tech/blog/"><img src="https://img.shields.io/badge/Blog-12%20articles-1f6feb?style=for-the-badge" alt="Blog: 12 articles"></a>
   <a href="mailto:shawonkhan529@gmail.com"><img src="https://img.shields.io/badge/Email-shawonkhan529%40gmail.com-141216?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
@@ -15,35 +15,35 @@
 Articles from my own work, with tested code. Each picture below is a few seconds of that article's own 3D scene. Open one, and the scene follows the paragraph you are reading.
 
 <p align="center">
-<a href="https://portfolio.sawon.tech/blog/validate-ai-output-n8n.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/n8n-still.webp"><img src="blog/n8n.webp" width="414" alt="Read: How to validate AI output in n8n and add human approval"></picture></a>
-<a href="https://portfolio.sawon.tech/blog/mcp-tool-design.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/mcp-still.webp"><img src="blog/mcp.webp" width="414" alt="Read: MCP tool design: 6 rules so AI assistants pick the right tool"></picture></a>
-<a href="https://portfolio.sawon.tech/blog/stop-duplicate-webhooks.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/duplicates-still.webp"><img src="blog/duplicates.webp" width="414" alt="Read: How to stop duplicate webhooks, orders and form entries"></picture></a>
-<a href="https://portfolio.sawon.tech/blog/woocommerce-checkout-block-validation.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/woo-still.webp"><img src="blog/woo.webp" width="414" alt="Read: WooCommerce checkout validation not working? Check the block"></picture></a>
-<a href="https://portfolio.sawon.tech/blog/chrome-extension-permissions.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/ext-still.webp"><img src="blog/ext.webp" width="414" alt="Read: Chrome extension permissions: how to ask for less"></picture></a>
-<a href="https://portfolio.sawon.tech/blog/can-ai-crawlers-read-your-website.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/served-still.webp"><img src="blog/served.webp" width="414" alt="Read: Can ChatGPT read your website? Check what AI crawlers get"></picture></a>
-<a href="https://portfolio.sawon.tech/blog/email-verification-results-explained.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/email-still.webp"><img src="blog/email.webp" width="414" alt="Read: Email verification results: what valid, catch-all and unknown mean"></picture></a>
-<a href="https://portfolio.sawon.tech/blog/idle-time-employee-tracking-software.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/idle-still.webp"><img src="blog/idle.webp" width="414" alt="Read: How to calculate idle time in employee tracking software"></picture></a>
-<a href="https://portfolio.sawon.tech/blog/check-vertical-video-before-posting.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/video-still.webp"><img src="blog/video.webp" width="414" alt="Read: How to check a Reel, Short or TikTok video before you post it"></picture></a>
-<a href="https://portfolio.sawon.tech/blog/product-photo-batch-quality-check.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/batch-still.webp"><img src="blog/batch.webp" width="414" alt="Read: How to quality check a batch of product photos before delivery"></picture></a>
-<a href="https://portfolio.sawon.tech/blog/wordpress-block-theme-client-editing.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/theme-still.webp"><img src="blog/theme.webp" width="414" alt="Read: WordPress block themes for clients: easy to edit, hard to break"></picture></a>
-<a href="https://portfolio.sawon.tech/blog/product-photo-white-background-check.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/photo-still.webp"><img src="blog/photo.webp" width="414" alt="Read: How to check product photos for a white background and size"></picture></a>
+<a href="https://sawon.tech/blog/validate-ai-output-n8n.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/n8n-still.webp"><img src="blog/n8n.webp" width="414" alt="Read: How to validate AI output in n8n and add human approval"></picture></a>
+<a href="https://sawon.tech/blog/mcp-tool-design.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/mcp-still.webp"><img src="blog/mcp.webp" width="414" alt="Read: MCP tool design: 6 rules so AI assistants pick the right tool"></picture></a>
+<a href="https://sawon.tech/blog/stop-duplicate-webhooks.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/duplicates-still.webp"><img src="blog/duplicates.webp" width="414" alt="Read: How to stop duplicate webhooks, orders and form entries"></picture></a>
+<a href="https://sawon.tech/blog/woocommerce-checkout-block-validation.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/woo-still.webp"><img src="blog/woo.webp" width="414" alt="Read: WooCommerce checkout validation not working? Check the block"></picture></a>
+<a href="https://sawon.tech/blog/chrome-extension-permissions.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/ext-still.webp"><img src="blog/ext.webp" width="414" alt="Read: Chrome extension permissions: how to ask for less"></picture></a>
+<a href="https://sawon.tech/blog/can-ai-crawlers-read-your-website.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/served-still.webp"><img src="blog/served.webp" width="414" alt="Read: Can ChatGPT read your website? Check what AI crawlers get"></picture></a>
+<a href="https://sawon.tech/blog/email-verification-results-explained.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/email-still.webp"><img src="blog/email.webp" width="414" alt="Read: Email verification results: what valid, catch-all and unknown mean"></picture></a>
+<a href="https://sawon.tech/blog/idle-time-employee-tracking-software.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/idle-still.webp"><img src="blog/idle.webp" width="414" alt="Read: How to calculate idle time in employee tracking software"></picture></a>
+<a href="https://sawon.tech/blog/check-vertical-video-before-posting.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/video-still.webp"><img src="blog/video.webp" width="414" alt="Read: How to check a Reel, Short or TikTok video before you post it"></picture></a>
+<a href="https://sawon.tech/blog/product-photo-batch-quality-check.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/batch-still.webp"><img src="blog/batch.webp" width="414" alt="Read: How to quality check a batch of product photos before delivery"></picture></a>
+<a href="https://sawon.tech/blog/wordpress-block-theme-client-editing.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/theme-still.webp"><img src="blog/theme.webp" width="414" alt="Read: WordPress block themes for clients: easy to edit, hard to break"></picture></a>
+<a href="https://sawon.tech/blog/product-photo-white-background-check.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/photo-still.webp"><img src="blog/photo.webp" width="414" alt="Read: How to check product photos for a white background and size"></picture></a>
 </p>
 
 <details>
 <summary>All twelve as a plain list</summary>
 
-- [How to validate AI output in n8n and add human approval](https://portfolio.sawon.tech/blog/validate-ai-output-n8n.html)
-- [MCP tool design: 6 rules so AI assistants pick the right tool](https://portfolio.sawon.tech/blog/mcp-tool-design.html)
-- [How to stop duplicate webhooks, orders and form entries](https://portfolio.sawon.tech/blog/stop-duplicate-webhooks.html)
-- [WooCommerce checkout validation not working? Check the block](https://portfolio.sawon.tech/blog/woocommerce-checkout-block-validation.html)
-- [Chrome extension permissions: how to ask for less](https://portfolio.sawon.tech/blog/chrome-extension-permissions.html)
-- [Can ChatGPT read your website? Check what AI crawlers get](https://portfolio.sawon.tech/blog/can-ai-crawlers-read-your-website.html)
-- [Email verification results: what valid, catch-all and unknown mean](https://portfolio.sawon.tech/blog/email-verification-results-explained.html)
-- [How to calculate idle time in employee tracking software](https://portfolio.sawon.tech/blog/idle-time-employee-tracking-software.html)
-- [How to check a Reel, Short or TikTok video before you post it](https://portfolio.sawon.tech/blog/check-vertical-video-before-posting.html)
-- [How to quality check a batch of product photos before delivery](https://portfolio.sawon.tech/blog/product-photo-batch-quality-check.html)
-- [WordPress block themes for clients: easy to edit, hard to break](https://portfolio.sawon.tech/blog/wordpress-block-theme-client-editing.html)
-- [How to check product photos for a white background and size](https://portfolio.sawon.tech/blog/product-photo-white-background-check.html)
+- [How to validate AI output in n8n and add human approval](https://sawon.tech/blog/validate-ai-output-n8n.html)
+- [MCP tool design: 6 rules so AI assistants pick the right tool](https://sawon.tech/blog/mcp-tool-design.html)
+- [How to stop duplicate webhooks, orders and form entries](https://sawon.tech/blog/stop-duplicate-webhooks.html)
+- [WooCommerce checkout validation not working? Check the block](https://sawon.tech/blog/woocommerce-checkout-block-validation.html)
+- [Chrome extension permissions: how to ask for less](https://sawon.tech/blog/chrome-extension-permissions.html)
+- [Can ChatGPT read your website? Check what AI crawlers get](https://sawon.tech/blog/can-ai-crawlers-read-your-website.html)
+- [Email verification results: what valid, catch-all and unknown mean](https://sawon.tech/blog/email-verification-results-explained.html)
+- [How to calculate idle time in employee tracking software](https://sawon.tech/blog/idle-time-employee-tracking-software.html)
+- [How to check a Reel, Short or TikTok video before you post it](https://sawon.tech/blog/check-vertical-video-before-posting.html)
+- [How to quality check a batch of product photos before delivery](https://sawon.tech/blog/product-photo-batch-quality-check.html)
+- [WordPress block themes for clients: easy to edit, hard to break](https://sawon.tech/blog/wordpress-block-theme-client-editing.html)
+- [How to check product photos for a white background and size](https://sawon.tech/blog/product-photo-white-background-check.html)
 
 </details>
 
@@ -96,6 +96,6 @@ Open them and try.
 
 ### Work with me
 
-I reply with a clear plan, a timeline and a fixed price before I start. Send a brief through my [portfolio](https://portfolio.sawon.tech/#contact) or email shawonkhan529@gmail.com.
+I reply with a clear plan, a timeline and a fixed price before I start. Send a brief through my [portfolio](https://sawon.tech/#contact) or email shawonkhan529@gmail.com.
 
-> **Note:** I built most of this work at Saffat IT, which owns it, so the source code stays private. My [portfolio](https://portfolio.sawon.tech/) shows live links, screenshots and case studies for each project.
+> **Note:** I built most of this work at Saffat IT, which owns it, so the source code stays private. My [portfolio](https://sawon.tech/) shows live links, screenshots and case studies for each project.
