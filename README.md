@@ -1,8 +1,8 @@
 <p align="center"><a href="https://sawon.tech/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="blog/hero-still.webp"><img src="blog/hero.webp" width="846" alt="Shawon. I build AI automation for agencies."></picture></a></p>
 
 <h2 align="center">Hi, I'm Shawon (Shonwor Hossen)</h2>
-<p align="center"><b>AI automation engineer for agencies</b><br>n8n workflows · AI integrations · SaaS products · Chrome extensions · white-label WordPress · UI design</p>
-<p align="center">I build software that finds what's broken, and fixes it. 8 years at Saffat IT, a company that serves clients in the US, UK and beyond. I started in photo and video editing there and now build its software.</p>
+<p align="center"><b>Web, software and AI developer for agencies</b><br>SaaS products · AI automation · Websites · WordPress · Chrome extensions · UI design</p>
+<p align="center">I build SaaS, AI and websites that work. When an app or an automation breaks, I fix it. Eight years in IT at Saffat IT in Bangladesh, the last two with development as my main work.</p>
 
 <p align="center">
   <a href="https://sawon.tech/"><img src="https://img.shields.io/badge/Portfolio-56%20projects-ff5b3e?style=for-the-badge" alt="Portfolio: 56 projects"></a>
@@ -63,7 +63,7 @@ Open them and try.
 
 - **AI that is checked before it acts:** lead scoring with sources in SAFFAT AI (Gemini with Search grounding), and edit plans validated before they touch a Premiere Pro timeline in AI Video Operator (in development).
 - **AI assistants and agents:** an MCP server for Truzelo, AI outreach in Chrome extensions, and an AI PC assistant that carries out tasks through a local Python agent (in development).
-- **n8n:** a cold email system with four workflows that finds leads, writes a personal first line with an LLM, sends and logs every step. You can copy my [four sample workflows](https://github.com/shawonkhan529-ux/n8n-checked-answers) that check an AI answer before it is used.
+- **n8n:** a cold email system with four workflows that finds leads, writes a personal first line with an LLM, sends and logs every step. You can copy my [four sample workflows](https://github.com/shawonkhan529-ux/n8n-checked-answers) that check an AI answer before it is used. A second template, [n8n-gmail-bounce-rescue](https://github.com/shawonkhan529-ux/n8n-gmail-bounce-rescue), reads a bounced Gmail message, finds the right address, asks you and resends the original with its files.
 
 ### What I build
 
